@@ -7,8 +7,6 @@ class score extends React.Component<Props> {
 
     constructor(props: Props) {
     super(props)
-    //score: 0,
-    //answeredQuestions: 0
     }
 
     render() {    return (
@@ -20,8 +18,12 @@ class score extends React.Component<Props> {
                     Your score is: {this.props.score}
                 </div><div>{(this.props.score < 10 && this.props.score != 0) ? "Keep trying!" : "Great job!"}</div></>
         }
-        {this.props.answeredQuestions === 6 && <><h1>Your final score is {this.props.score}</h1></>}
+        {this.props.answeredQuestions === 6 && <><h1>Your final score is {this.props.score}</h1>
+        <button data-testid="restart-button">Restart Game</button>
+        <button data-testid="previous-scores-button">view previous scores</button>    
+        </>}
         </div>
+        
         </>
     )
     

@@ -94,7 +94,7 @@ class challenges extends React.Component<Props, { radioSelected: boolean[], scor
                                  )
                           }}  
                    />
-                  <label style={{ color: 'pink' }} 
+                  <label  className='questions'
                          htmlFor="question"
                          data-testid={`option-${index}-label`} > {issue.option} </label>  
                 </div>       
