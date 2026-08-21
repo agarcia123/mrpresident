@@ -1,5 +1,5 @@
 
-import './App.css'
+import './css/App.css'
 import Challenges from './challenges';
 import React from "react";
 
