@@ -3,6 +3,8 @@ import React from "react";
 import Score from './score';
 import { options } from './data/questions.ts'
 
+interface Props {}
+
 class challenges extends React.Component<Props, { radioSelected: boolean[], score: number, questionCount: number}> {
   constructor(props: Props) {
     super(props)
@@ -40,12 +42,12 @@ class challenges extends React.Component<Props, { radioSelected: boolean[], scor
                          aria-selected={this.state.radioSelected[index]} 
                          checked={this.state.radioSelected[index]}
                          onClick={() => {this.setState(
-                                {radioSelected: this.state.radioSelected.map((v, i) => i === index ? true : false),
-                                 score: issue.score+this.state.score + randomFactor,
-                                 questionCount: this.state.questionCount + 1
-                                }     
-                                 )
-                          }}  
+                                        {radioSelected: this.state.radioSelected.map((v, i) => i === index ? true : false),
+                                         score: issue.score+this.state.score + randomFactor,
+                                         questionCount: this.state.questionCount + 1
+                                         })
+                                        }
+                                  }  
                    />
                   <label  className='questions'
                          htmlFor="question"
