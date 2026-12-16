@@ -6,6 +6,11 @@
   font-weight: 400;
 }
 
+#game-title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
 body {
   background-color: #70c1e080;
   max-width: 1024px; 
@@ -19,7 +24,7 @@ body {
 
 .questions{
   text-align: left;
-  color: #8de7e7;
+  color: #111313;
 }
 
 .score-low{
@@ -37,6 +42,7 @@ body {
 
 .card {
   padding: 2em;
+   color: #1a0d05;
 }
 
  .my-picture {
